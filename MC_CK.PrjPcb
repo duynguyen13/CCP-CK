@@ -100,7 +100,7 @@ GenerateClassCluster=0
 DocumentUniqueId=SPMMOISR
 
 [Document4]
-DocumentPath=Project Outputs for MC_CK\GERBER.Cam
+DocumentPath=Project Outputs for MC_CK\gerber.Cam
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -117,7 +117,24 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document5]
-DocumentPath=Project Outputs for MC_CK\DRILL.Cam
+DocumentPath=Project Outputs for MC_CK\drill.Cam
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document6]
+DocumentPath=MC_CK.OutJob
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -150,86 +167,94 @@ DocumentPath=Project Outputs for MC_CK\MC_CK.G1
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GBL
+DocumentPath=Project Outputs for MC_CK\MC_CK.G2
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GBO
+DocumentPath=Project Outputs for MC_CK\MC_CK.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GBP
+DocumentPath=Project Outputs for MC_CK\MC_CK.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GBS
+DocumentPath=Project Outputs for MC_CK\MC_CK.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GD1
+DocumentPath=Project Outputs for MC_CK\MC_CK.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GG1
+DocumentPath=Project Outputs for MC_CK\MC_CK.GD1
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GKO
+DocumentPath=Project Outputs for MC_CK\MC_CK.GG1
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GM
+DocumentPath=Project Outputs for MC_CK\MC_CK.GKO
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GM1
+DocumentPath=Project Outputs for MC_CK\MC_CK.GM
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GM13
+DocumentPath=Project Outputs for MC_CK\MC_CK.GM1
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GM15
+DocumentPath=Project Outputs for MC_CK\MC_CK.GM13
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GP1
+DocumentPath=Project Outputs for MC_CK\MC_CK.GM15
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GPB
+DocumentPath=Project Outputs for MC_CK\MC_CK.GP1
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GPT
+DocumentPath=Project Outputs for MC_CK\MC_CK.GP2
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GTL
+DocumentPath=Project Outputs for MC_CK\MC_CK.GPB
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GTO
+DocumentPath=Project Outputs for MC_CK\MC_CK.GPT
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GTP
+DocumentPath=Project Outputs for MC_CK\MC_CK.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=Project Outputs for MC_CK\MC_CK.GTS
+DocumentPath=Project Outputs for MC_CK\MC_CK.GTO
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=Project Outputs for MC_CK\MC_CK.LDP
+DocumentPath=Project Outputs for MC_CK\MC_CK.GTP
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=Project Outputs for MC_CK\MC_CK.REP
+DocumentPath=Project Outputs for MC_CK\MC_CK.GTS
 DItemRevisionGUID=
 
 [GeneratedDocument25]
+DocumentPath=Project Outputs for MC_CK\MC_CK.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument26]
+DocumentPath=Project Outputs for MC_CK\MC_CK.REP
+DItemRevisionGUID=
+
+[GeneratedDocument27]
 DocumentPath=Project Outputs for MC_CK\MC_CK.TXT
 DItemRevisionGUID=
 
@@ -242,6 +267,44 @@ Variant=[No Variations]
 OutputJobsCount=0
 ContentTypeGUID=CB6F2064-E317-11DF-B822-12313F0024A2
 ConfigurationType=Source
+
+[Generic_SmartPDF]
+AutoOpenFile=-1
+AutoOpenOutJob=-1
+
+[Generic_SmartPDFSettings]
+ProjectMode=0
+ZoomPrecision=50
+AddNetsInformation=-1
+AddNetPins=-1
+AddNetNetLabels=-1
+AddNetPorts=-1
+ShowComponentParameters=-1
+GlobalBookmarks=0
+ExportBOM=0
+TemplateFilename=
+TemplateStoreRelative=-1
+PCB_PrintColor=2
+SCH_PrintColor=0
+PrintQuality=-3
+SCH_ShowNoErc=-1
+SCH_ShowParameter=-1
+SCH_ShowProbes=-1
+SCH_ShowBlankets=-1
+SCH_NoERCSymbolsToShow="Thin Cross","Thick Cross","Small Cross",Checkbox,Triangle
+SCH_ShowNote=-1
+SCH_ShowNoteCollapsed=-1
+Wir_PrintColor=0
+Ldr_PrintColor=0
+SCH_ExpandLogicalToPhysical=-1
+SCH_VariantName=
+SCH_ExpandComponentDesignators=-1
+SCH_ExpandNetlabels=0
+SCH_ExpandPorts=0
+SCH_ExpandSheetNumber=0
+SCH_ExpandDocumentNumber=0
+SCH_HasExpandLogicalToPhysicalSheets=0
+SaveSettingsToOutJob=-1
 
 [OutputGroup1]
 Name=Netlist Outputs
@@ -484,7 +547,7 @@ OutputDefault1=0
 Configuration1_Name1=ForceUpdateSettings
 Configuration1_Item1=False
 Configuration1_Name2=OutputConfigurationParameter1
-Configuration1_Item2=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=False|GenerateSeparateViaTypeFiles=False|GenerateToolsByDrillSymbols=False|NumberOfDecimals=5|NumberOfUnits=2|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Imperial|ZeroesMode=SuppressLeadingZeroes|DocumentPath=D:\WORK\Nhiem_vu\MACH_CK\MCK\MC_CK.PcbDoc
+Configuration1_Item2=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=False|GenerateSeparateViaTypeFiles=False|GenerateToolsByDrillSymbols=False|NumberOfDecimals=5|NumberOfUnits=2|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Imperial|ZeroesMode=SuppressLeadingZeroes|DocumentPath=D:\WORK\Nhiem_vu\Tong_Hop_CCP\CK_FINAL\MCK\MC_CK.PcbDoc
 OutputType2=Mask
 OutputName2=Solder/Paste Mask Prints
 OutputDocumentPath2=
@@ -549,7 +612,7 @@ OutputDefault12=0
 Configuration12_Name1=ForceUpdateSettings
 Configuration12_Item1=False
 Configuration12_Name2=OutputConfigurationParameter1
-Configuration12_Item2=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|BoardID=SPMMOISR|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=500000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=False|GenerateDRCRulesFile=False|GenerateReliefShapes=True|GenerateReports=True|GerberUnit=Imperial|GerberUnit=Imperial|IncludeUnconnectedMidLayerPads=True|LayerClassesMirror.Set= |LayerClassesPlot.Set= |LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MergePadAndRegion=False|MinusApertureTolerance=50|MinusApertureTolerance=50|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NoRegularPolygons=False|NumberOfDecimals=5|NumberOfDecimals=5|OptimizeChangeLocationCommands=True|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray,16777217~1,16842753~1,16777218~1,16842751~1,16973830~1,16973831~1,16973834~1,16973835~1,16973832~1,16973833~1,16908289~1,16908301~1,16908303~1,16973837~1,16973848~1,16973849~1|PlotBoardProfile=True|PlotBoardProfileFileName=MC_CK.GM|PlotDrillDrawingLayerPair0_Backdrill=False|PlotDrillDrawingLayerPair0_Checked=True|PlotDrillDrawingLayerPair0_DrillType=Regular|PlotDrillDrawingLayerPair0_FileName=MC_CK.GD1|PlotDrillDrawingLayerPair0_HighLayer=Bottom Layer|PlotDrillDrawingLayerPair0_LowLayer=Top Layer|PlotDrillGuideLayerPair0_Backdrill=False|PlotDrillGuideLayerPair0_Checked=True|PlotDrillGuideLayerPair0_DrillType=Regular|PlotDrillGuideLayerPair0_FileName=MC_CK.GG1|PlotDrillGuideLayerPair0_HighLayer=Bottom Layer|PlotDrillGuideLayerPair0_LowLayer=Top Layer|PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=False|PlotUsedDrillGuideLayerPairs=False|PlusApertureTolerance=50|PlusApertureTolerance=50|Record=GerberView|SoftwareArcs=False|Sorted=False|Sorted=False|UserLayerName.Caption0=MC_CK.GBO|UserLayerName.Caption1=MC_CK.GTP|UserLayerName.Caption10=MC_CK.G1|UserLayerName.Caption11=MC_CK.GBS|UserLayerName.Caption12=MC_CK.GM1|UserLayerName.Caption13=MC_CK.GBL|UserLayerName.Caption14=MC_CK.GM5|UserLayerName.Caption15=MC_CK.GM15|UserLayerName.Caption16=MC_CK.GM3|UserLayerName.Caption17=MC_CK.GM20|UserLayerName.Caption18=MC_CK.GTL|UserLayerName.Caption19=MC_CK.GKO|UserLayerName.Caption2=MC_CK.GTO|UserLayerName.Caption3=MC_CK.GTS|UserLayerName.Caption4=MC_CK.GM13|UserLayerName.Caption5=MC_CK.GM21|UserLayerName.Caption6=MC_CK.GPT|UserLayerName.Caption7=MC_CK.GPB|UserLayerName.Caption8=MC_CK.GBP|UserLayerName.Caption9=MC_CK.GP1|UserLayerName.Count=20|UserLayerName.Layer0=16973831|UserLayerName.Layer1=16973832|UserLayerName.Layer10=16777218|UserLayerName.Layer11=16973835|UserLayerName.Layer12=16908289|UserLayerName.Layer13=16842751|UserLayerName.Layer14=16908293|UserLayerName.Layer15=16908303|UserLayerName.Layer16=16908291|UserLayerName.Layer17=16908308|UserLayerName.Layer18=16777217|UserLayerName.Layer19=16973837|UserLayerName.Layer2=16973830|UserLayerName.Layer3=16973834|UserLayerName.Layer4=16908301|UserLayerName.Layer5=16908309|UserLayerName.Layer6=16973848|UserLayerName.Layer7=16973849|UserLayerName.Layer8=16973833|UserLayerName.Layer9=16842753|DocumentPath=D:\WORK\Nhiem_vu\MACH_CK\MCK\MC_CK.PcbDoc
+Configuration12_Item2=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|BoardID=SPMMOISR|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=500000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=False|GenerateDRCRulesFile=False|GenerateReliefShapes=True|GenerateReports=True|GerberUnit=Imperial|GerberUnit=Imperial|IncludeUnconnectedMidLayerPads=True|LayerClassesMirror.Set= |LayerClassesPlot.Set= |LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MergePadAndRegion=False|MinusApertureTolerance=50|MinusApertureTolerance=50|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NoRegularPolygons=False|NumberOfDecimals=5|NumberOfDecimals=5|OptimizeChangeLocationCommands=True|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray,16777217~1,16842753~1,16777218~1,16842751~1,16973830~1,16973831~1,16973834~1,16973835~1,16973832~1,16973833~1,16908289~1,16908301~1,16908303~1,16973837~1,16973848~1,16973849~1,16777219~1,16842754~1|PlotBoardProfile=True|PlotBoardProfileFileName=MC_CK.GM|PlotDrillDrawingLayerPair0_Backdrill=False|PlotDrillDrawingLayerPair0_Checked=True|PlotDrillDrawingLayerPair0_DrillType=Regular|PlotDrillDrawingLayerPair0_FileName=MC_CK.GD1|PlotDrillDrawingLayerPair0_HighLayer=Bottom Layer|PlotDrillDrawingLayerPair0_LowLayer=Top Layer|PlotDrillGuideLayerPair0_Backdrill=False|PlotDrillGuideLayerPair0_Checked=True|PlotDrillGuideLayerPair0_DrillType=Regular|PlotDrillGuideLayerPair0_FileName=MC_CK.GG1|PlotDrillGuideLayerPair0_HighLayer=Bottom Layer|PlotDrillGuideLayerPair0_LowLayer=Top Layer|PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=False|PlotUsedDrillGuideLayerPairs=False|PlusApertureTolerance=50|PlusApertureTolerance=50|Record=GerberView|SoftwareArcs=False|Sorted=False|Sorted=False|UserLayerName.Caption0=MC_CK.GBO|UserLayerName.Caption1=MC_CK.GTP|UserLayerName.Caption10=MC_CK.G2|UserLayerName.Caption11=MC_CK.GBS|UserLayerName.Caption12=MC_CK.GP2|UserLayerName.Caption13=MC_CK.G1|UserLayerName.Caption14=MC_CK.GM1|UserLayerName.Caption15=MC_CK.GBL|UserLayerName.Caption16=MC_CK.GM5|UserLayerName.Caption17=MC_CK.GM15|UserLayerName.Caption18=MC_CK.GM29|UserLayerName.Caption19=MC_CK.GM3|UserLayerName.Caption2=MC_CK.GTO|UserLayerName.Caption20=MC_CK.GM20|UserLayerName.Caption21=MC_CK.GTL|UserLayerName.Caption22=MC_CK.GBP|UserLayerName.Caption3=MC_CK.GTS|UserLayerName.Caption4=MC_CK.GM13|UserLayerName.Caption5=MC_CK.GM21|UserLayerName.Caption6=MC_CK.GPT|UserLayerName.Caption7=MC_CK.GPB|UserLayerName.Caption8=MC_CK.GKO|UserLayerName.Caption9=MC_CK.GP1|UserLayerName.Count=23|UserLayerName.Layer0=16973831|UserLayerName.Layer1=16973832|UserLayerName.Layer10=16777218|UserLayerName.Layer11=16973835|UserLayerName.Layer12=16842754|UserLayerName.Layer13=16777219|UserLayerName.Layer14=16908289|UserLayerName.Layer15=16842751|UserLayerName.Layer16=16908293|UserLayerName.Layer17=16908303|UserLayerName.Layer18=16908317|UserLayerName.Layer19=16908291|UserLayerName.Layer2=16973830|UserLayerName.Layer20=16908308|UserLayerName.Layer21=16777217|UserLayerName.Layer22=16973833|UserLayerName.Layer3=16973834|UserLayerName.Layer4=16908301|UserLayerName.Layer5=16908309|UserLayerName.Layer6=16973848|UserLayerName.Layer7=16973849|UserLayerName.Layer8=16973837|UserLayerName.Layer9=16842753|DocumentPath=D:\WORK\Nhiem_vu\Tong_Hop_CCP\CK_FINAL\MCK\MC_CK.PcbDoc
 
 [OutputGroup6]
 Name=Report Outputs
@@ -562,6 +625,20 @@ OutputDocumentPath1=
 OutputVariantName1=[No Variations]
 OutputDefault1=0
 PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
+Configuration1_Name1=ColumnNameFormat
+Configuration1_Item1=CaptionAsName
+Configuration1_Name2=ForceUpdateSettings
+Configuration1_Item2=False
+Configuration1_Name3=General
+Configuration1_Item3=OpenExported=False|AddToProject=False|ReportBOMViolationsInMessages=False|ForceFit=False|NotFitted=False|Database=False|DatabasePriority=False|IncludePcbData=False|IncludeVaultData=False|IncludeCloudData=False|IncludeDocumentData=True|IncludeAlternatives=False|ShowExportOptions=True|TemplateFilename=|TemplateVaultGuid=|TemplateItemGuid=|TemplateRevisionGuid=|BatchMode=5|FormWidth=1200|FormHeight=710|SupplierProdQty=1|SupplierAutoQty=False|SupplierUseCachedPricing=False|SupplierCurrency=USD|SolutionsPerItem=1|SuppliersPerSolution=1|ViewType=0|UseDirectApi=False|BomSetName=
+Configuration1_Name4=GroupOrder
+Configuration1_Item4=Comment=True|Footprint=True
+Configuration1_Name5=SortOrder
+Configuration1_Item5=Designator=Up|Comment=Up|Footprint=Up
+Configuration1_Name6=VisibleOrder
+Configuration1_Item6=Designator=120|Comment=120|Footprint=120|Quantity=120
+Configuration1_Name7=VisibleOrder_Flat
+Configuration1_Item7=Designator=120|Comment=120|Footprint=120|Quantity=120
 OutputType2=ComponentCrossReference
 OutputName2=Component Cross Reference Report
 OutputDocumentPath2=
@@ -1220,6 +1297,241 @@ UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
 
+[NetInfos]
+Net1=NetName=1_10|NetColor=$00FF6E6E
+Net2=NetName=1_11|NetColor=$006EFF6E
+Net3=NetName=1_13|NetColor=$006EFF6E
+Net4=NetName=1_14|NetColor=$006E6EFF
+Net5=NetName=1_15|NetColor=$006EFF6E
+Net6=NetName=1_17|NetColor=$006EFF6E
+Net7=NetName=1_18|NetColor=$006EFF6E
+Net8=NetName=1_19|NetColor=$006EFF6E
+Net9=NetName=1_20|NetColor=$006EFF6E
+Net10=NetName=1_21|NetColor=$006EFF6E
+Net11=NetName=1_22|NetColor=$006EFF6E
+Net12=NetName=1_24|NetColor=$006EFF6E
+Net13=NetName=1_25|NetColor=$006EFF6E
+Net14=NetName=1_27|NetColor=$006EFF6E
+Net15=NetName=1_29|NetColor=$006EFF6E
+Net16=NetName=1_30|NetColor=$006EFF6E
+Net17=NetName=1_31|NetColor=$006EFF6E
+Net18=NetName=1_32|NetColor=$006EFF6E
+Net19=NetName=1_33|NetColor=$006EFF6E
+Net20=NetName=1_34|NetColor=$006EFF6E
+Net21=NetName=1_35|NetColor=$006EFF6E
+Net22=NetName=1_36|NetColor=$006EFF6E
+Net23=NetName=1_38|NetColor=$006EFF6E
+Net24=NetName=1_4|NetColor=$006EFF6E
+Net25=NetName=1_40|NetColor=$006EFF6E
+Net26=NetName=1_41|NetColor=$006EFF6E
+Net27=NetName=1_42|NetColor=$006EFF6E
+Net28=NetName=1_43|NetColor=$006EFF6E
+Net29=NetName=1_44|NetColor=$006EFF6E
+Net30=NetName=1_45|NetColor=$006EFF6E
+Net31=NetName=1_46|NetColor=$006EFF6E
+Net32=NetName=1_5|NetColor=$006EFF6E
+Net33=NetName=1_6|NetColor=$006EFF6E
+Net34=NetName=1_7|NetColor=$006EFF6E
+Net35=NetName=1_8|NetColor=$006EFF6E
+Net36=NetName=1_9|NetColor=$006EFF6E
+Net37=NetName=17|NetColor=$006EFF6E
+Net38=NetName=18|NetColor=$006EFF6E
+Net39=NetName=2_11|NetColor=$006EFF6E
+Net40=NetName=2_12|NetColor=$006EFF6E
+Net41=NetName=2_13|NetColor=$006EFF6E
+Net42=NetName=2_14|NetColor=$006EFF6E
+Net43=NetName=2_16|NetColor=$006EFF6E
+Net44=NetName=2_17|NetColor=$006EFF6E
+Net45=NetName=2_18|NetColor=$006EFF6E
+Net46=NetName=2_19|NetColor=$006EFF6E
+Net47=NetName=2_20|NetColor=$006EFF6E
+Net48=NetName=2_21|NetColor=$006EFF6E
+Net49=NetName=2_23|NetColor=$006EFF6E
+Net50=NetName=2_25|NetColor=$006EFF6E
+Net51=NetName=2_26|NetColor=$006EFF6E
+Net52=NetName=2_3|NetColor=$006EFF6E
+Net53=NetName=2_32|NetColor=$006EFF6E
+Net54=NetName=2_33|NetColor=$006EFF6E
+Net55=NetName=2_34|NetColor=$006EFF6E
+Net56=NetName=2_35|NetColor=$006EFF6E
+Net57=NetName=2_36|NetColor=$006EFF6E
+Net58=NetName=2_37|NetColor=$006EFF6E
+Net59=NetName=2_38|NetColor=$006EFF6E
+Net60=NetName=2_40|NetColor=$006EFF6E
+Net61=NetName=2_41|NetColor=$006EFF6E
+Net62=NetName=2_42|NetColor=$006EFF6E
+Net63=NetName=2_44|NetColor=$006EFF6E
+Net64=NetName=2_46|NetColor=$006EFF6E
+Net65=NetName=2_7|NetColor=$006EFF6E
+Net66=NetName=2_9|NetColor=$006EFF6E
+Net67=NetName=20|NetColor=$006EFF6E
+Net68=NetName=-20V|NetColor=$006EFF6E
+Net69=NetName=21|NetColor=$006EFF6E
+Net70=NetName=22|NetColor=$006EFF6E
+Net71=NetName=23|NetColor=$006EFF6E
+Net72=NetName=29|NetColor=$006EFF6E
+Net73=NetName=3_10|NetColor=$006EFF6E
+Net74=NetName=3_11|NetColor=$006EFF6E
+Net75=NetName=3_13|NetColor=$006EFF6E
+Net76=NetName=3_14|NetColor=$006EFF6E
+Net77=NetName=3_15|NetColor=$006EFF6E
+Net78=NetName=3_23|NetColor=$006EFF6E
+Net79=NetName=3_24|NetColor=$006EFF6E
+Net80=NetName=3_25|NetColor=$006EFF6E
+Net81=NetName=3_27|NetColor=$006EFF6E
+Net82=NetName=3_30|NetColor=$006EFF6E
+Net83=NetName=3_34|NetColor=$006EFF6E
+Net84=NetName=3_36|NetColor=$006EFF6E
+Net85=NetName=3_37|NetColor=$006EFF6E
+Net86=NetName=3_38|NetColor=$006EFF6E
+Net87=NetName=3_39|NetColor=$006E6EFF
+Net88=NetName=3_40|NetColor=$006EFF6E
+Net89=NetName=3_42|NetColor=$006EFF6E
+Net90=NetName=3_43|NetColor=$006EFF6E
+Net91=NetName=3_7|NetColor=$006EFF6E
+Net92=NetName=3_8|NetColor=$006EFF6E
+Net93=NetName=3_9|NetColor=$006EFF6E
+Net94=NetName=31|NetColor=$006EFF6E
+Net95=NetName=33|NetColor=$006EFF6E
+Net96=NetName=36|NetColor=$006EFF6E
+Net97=NetName=37|NetColor=$006EFF6E
+Net98=NetName=38|NetColor=$006EFF6E
+Net99=NetName=39|NetColor=$006EFF6E
+Net100=NetName=-4.7V|NetColor=$006EFF6E
+Net101=NetName=41|NetColor=$006EFF6E
+Net102=NetName=42|NetColor=$006EFF6E
+Net103=NetName=43|NetColor=$006EFF6E
+Net104=NetName=44|NetColor=$006EFF6E
+Net105=NetName=45|NetColor=$006EFF6E
+Net106=NetName=46|NetColor=$006EFF6E
+Net107=NetName=47|NetColor=$006EFF6E
+Net108=NetName=49|NetColor=$006EFF6E
+Net109=NetName=50|NetColor=$006EFF6E
+Net110=NetName=51|NetColor=$006EFF6E
+Net111=NetName=52|NetColor=$006EFF6E
+Net112=NetName=53|NetColor=$006EFF6E
+Net113=NetName=55|NetColor=$006EFF6E
+Net114=NetName=56|NetColor=$006EFF6E
+Net115=NetName=58|NetColor=$006EFF6E
+Net116=NetName=60|NetColor=$006EFF6E
+Net117=NetName=73|NetColor=$006EFF6E
+Net118=NetName=CK đến Cф|NetColor=$006EFF6E
+Net119=NetName=Dẫn|NetColor=$006EFF6E
+Net120=NetName=Net1C1_2|NetColor=$006EFF6E
+Net121=NetName=Net1C14_1|NetColor=$006EFF6E
+Net122=NetName=Net1C14_2|NetColor=$006EFF6E
+Net123=NetName=Net1C17_1|NetColor=$006EFF6E
+Net124=NetName=Net1C17_2|NetColor=$006EFF6E
+Net125=NetName=Net1C18_1|NetColor=$006EFF6E
+Net126=NetName=Net1C18_2|NetColor=$006EFF6E
+Net127=NetName=Net1C2_1|NetColor=$006EFF6E
+Net128=NetName=Net1C3_1|NetColor=$006EFF6E
+Net129=NetName=Net1C3_2|NetColor=$006EFF6E
+Net130=NetName=Net1C7_2|NetColor=$006EFF6E
+Net131=NetName=Net1C8_1|NetColor=$006EFF6E
+Net132=NetName=Net1D1_2|NetColor=$006EFF6E
+Net133=NetName=Net1D13_1|NetColor=$006EFF6E
+Net134=NetName=Net1D2_1|NetColor=$006EFF6E
+Net135=NetName=Net1D3_1|NetColor=$006EFF6E
+Net136=NetName=Net1D3_4_1|NetColor=$006EFF6E
+Net137=NetName=Net1D3_4_3|NetColor=$006EFF6E
+Net138=NetName=Net1D5_6_1|NetColor=$006EFF6E
+Net139=NetName=Net1D5_6_3|NetColor=$006EFF6E
+Net140=NetName=Net1D6_7_1|NetColor=$006EFF6E
+Net141=NetName=Net1R13_2|NetColor=$006EFF6E
+Net142=NetName=Net1R15_2|NetColor=$006EFF6E
+Net143=NetName=Net1R18_1|NetColor=$006EFF6E
+Net144=NetName=Net1R19_1|NetColor=$006EFF6E
+Net145=NetName=Net1R3_1|NetColor=$006EFF6E
+Net146=NetName=Net1R6_1|NetColor=$006EFF6E
+Net147=NetName=Net1R8_1|NetColor=$006EFF6E
+Net148=NetName=Net1R9_1|NetColor=$006EFF6E
+Net149=NetName=Net1U1_2|NetColor=$006EFF6E
+Net150=NetName=Net2C1_2|NetColor=$006EFF6E
+Net151=NetName=Net2C10_1|NetColor=$006EFF6E
+Net152=NetName=Net2C11_1|NetColor=$006EFF6E
+Net153=NetName=Net2C12_1|NetColor=$006EFF6E
+Net154=NetName=Net2C13_1|NetColor=$006EFF6E
+Net155=NetName=Net2C2_2|NetColor=$006EFF6E
+Net156=NetName=Net2C3_2|NetColor=$006EFF6E
+Net157=NetName=Net2C4_2|NetColor=$006EFF6E
+Net158=NetName=Net2C5_2|NetColor=$006EFF6E
+Net159=NetName=Net2C6_1|NetColor=$006EFF6E
+Net160=NetName=Net2C7_1|NetColor=$006EFF6E
+Net161=NetName=Net2C8_1|NetColor=$006EFF6E
+Net162=NetName=Net2C9_1|NetColor=$006EFF6E
+Net163=NetName=Net2D1_1|NetColor=$006EFF6E
+Net164=NetName=Net2D1_2|NetColor=$006EFF6E
+Net165=NetName=Net2D1_3|NetColor=$006EFF6E
+Net166=NetName=Net2D3_1|NetColor=$006EFF6E
+Net167=NetName=Net2R7_1|NetColor=$006EFF6E
+Net168=NetName=Net2R7_2|NetColor=$006EFF6E
+Net169=NetName=Net2U1_10|NetColor=$006EFF6E
+Net170=NetName=Net2U1_11|NetColor=$006EFF6E
+Net171=NetName=Net2U10_5|NetColor=$006EFF6E
+Net172=NetName=Net2U10_6|NetColor=$006EFF6E
+Net173=NetName=Net2U11_7|NetColor=$006EFF6E
+Net174=NetName=Net2U12_10|NetColor=$006EFF6E
+Net175=NetName=Net2U12_11|NetColor=$006EFF6E
+Net176=NetName=Net2U12_12|NetColor=$006EFF6E
+Net177=NetName=Net2U2_1|NetColor=$006EFF6E
+Net178=NetName=Net2U3_6|NetColor=$006EFF6E
+Net179=NetName=Net2U4_1|NetColor=$006EFF6E
+Net180=NetName=Net2U7_10|NetColor=$006EFF6E
+Net181=NetName=Net2U8_8|NetColor=$006EFF6E
+Net182=NetName=Net2U8_9|NetColor=$006EFF6E
+Net183=NetName=Net2U9_2|NetColor=$006EFF6E
+Net184=NetName=Net3C1_2|NetColor=$006EFF6E
+Net185=NetName=Net3C10_2|NetColor=$006EFF6E
+Net186=NetName=Net3C11_1|NetColor=$006EFF6E
+Net187=NetName=Net3C17_1|NetColor=$006EFF6E
+Net188=NetName=Net3C18_1|NetColor=$006EFF6E
+Net189=NetName=Net3C2_2|NetColor=$006EFF6E
+Net190=NetName=Net3C9_1|NetColor=$006EFF6E
+Net191=NetName=Net3D1_2|NetColor=$006EFF6E
+Net192=NetName=Net3R1_2|NetColor=$006EFF6E
+Net193=NetName=Net3R10_1|NetColor=$006EFF6E
+Net194=NetName=Net3R11_1|NetColor=$006EFF6E
+Net195=NetName=Net3R15_2|NetColor=$006EFF6E
+Net196=NetName=Net3R16_2|NetColor=$006EFF6E
+Net197=NetName=Net3R2_2|NetColor=$006EFF6E
+Net198=NetName=Net3R5_1|NetColor=$006EFF6E
+Net199=NetName=Net3U10_12|NetColor=$006EFF6E
+Net200=NetName=Net3U10_13|NetColor=$006EFF6E
+Net201=NetName=Net3U10_14|NetColor=$006EFF6E
+Net202=NetName=Net3U10_6|NetColor=$006EFF6E
+Net203=NetName=Net3U5_10|NetColor=$006EFF6E
+Net204=NetName=Net3U5_13|NetColor=$006EFF6E
+Net205=NetName=Net3U5_3|NetColor=$006EFF6E
+Net206=NetName=Net3U5_6|NetColor=$006EFF6E
+Net207=NetName=Net3U6_11|NetColor=$006EFF6E
+Net208=NetName=Net3U6_7|NetColor=$006EFF6E
+Net209=NetName=Net3U7_1|NetColor=$006EFF6E
+Net210=NetName=Net3U8_1|NetColor=$006EFF6E
+Net211=NetName=Net3U8_10|NetColor=$006EFF6E
+Net212=NetName=Net3U8_9|NetColor=$006EFF6E
+Net213=NetName=Net3U9_12|NetColor=$006EFF6E
+Net214=NetName=Net3U9_13|NetColor=$006EFF6E
+Net215=NetName=Net3U9_6|NetColor=$006EFF6E
+Net216=NetName=NetC1_1|NetColor=$006EFF6E
+Net217=NetName=NetC10_1|NetColor=$006EFF6E
+Net218=NetName=NetC12_1|NetColor=$006EFF6E
+Net219=NetName=NetC17_1|NetColor=$006EFF6E
+Net220=NetName=NetC17_2|NetColor=$006EFF6E
+Net221=NetName=NetC18_2|NetColor=$006EFF6E
+Net222=NetName=NetC8*_1|NetColor=$006EFF6E
+Net223=NetName=NetC8*_2|NetColor=$006EFF6E
+Net224=NetName=NetC9*_1|NetColor=$006EFF6E
+Net225=NetName=NetE2_7|NetColor=$006EFF6E
+Net226=NetName=NetE6_10|NetColor=$006EFF6E
+Net227=NetName=NetE6_2|NetColor=$006EFF6E
+Net228=NetName=NetE6_4|NetColor=$006EFF6E
+Net229=NetName=NetE6_9|NetColor=$006EFF6E
+Net230=NetName=NetP1_12|NetColor=$006E6EFF
+Net231=NetName=NetR37*_1|NetColor=$006EFF6E
+Net232=NetName=Pha của ЭРСК|NetColor=$006EFF6E
+Net233=NetName=Pha của ЭРСЛ|NetColor=$006E6EFF
+
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
 ComparisonOptions1=Kind=Net Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
@@ -1230,4 +1542,12 @@ ComparisonOptions5=Kind=Structure Class|MinPercent=75|MinMatch=3|ShowMatch=0|Use
 
 [SmartPDF]
 PageOptions=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=Letter|PaperIndex=1
+Configuration_Name1=OutputConfigurationParameter1
+Configuration_Item1=DesignatorDisplayMode=Physical|PrintArea=DesignExtent|PrintAreaLowerLeftCornerX=0|PrintAreaLowerLeftCornerY=0|PrintAreaUpperRightCornerX=0|PrintAreaUpperRightCornerY=0|Record=PcbPrintView|DocumentPath=D:\WORK\Nhiem_vu\Tong_Hop_CCP\CK_FINAL\MCK\MC_CK.PcbDoc
+Configuration_Name2=OutputConfigurationParameter2
+Configuration_Item2=IncludeBoardCutouts=False|IncludeBottomLayerComponents=True|IncludeMultiLayerComponents=False|IncludeTopLayerComponents=True|IncludeViewports=True|Index=0|Mirror=False|Name=Multilayer Composite Print|PadNumberFontSize=14|Record=PcbPrintOut|ShowHoles=False|ShowPadNets=False|ShowPadNumbers=False|SubstituteFonts=True|DocumentPath=D:\WORK\Nhiem_vu\Tong_Hop_CCP\CK_FINAL\MCK\MC_CK.PcbDoc
+Configuration_Name3=OutputConfigurationParameter3
+Configuration_Item3=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|DrillType=Regular|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=KeepOutLayer|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer|DocumentPath=D:\WORK\Nhiem_vu\Tong_Hop_CCP\CK_FINAL\MCK\MC_CK.PcbDoc
+Configuration_Name4=OutputConfigurationParameter4
+Configuration_Item4=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|DrillType=Regular|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=TopOverlay|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer|DocumentPath=D:\WORK\Nhiem_vu\Tong_Hop_CCP\CK_FINAL\MCK\MC_CK.PcbDoc
 
